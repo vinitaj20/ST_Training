@@ -1,0 +1,83 @@
+Food Delivery App – Test Plan Document
+
+Test Plan Identifier
+This is the unique ID - ID FD-TP-001
+ assigned to the test plan so it can be easily tracked and referenced throughout the project.
+
+Reference
+This plan is based on the Business Requirements Document (BRD), UI/UX wireframes, API documentation, workflow diagrams, and environment setup documentation.
+Introduction
+The purpose of this Test Plan is to outline the strategy, scope, objectives, resources, risks, assumptions, and timelines for testing the Food Delivery Application. The application consists of three major modules: User App, Restaurant App/Panel, and Delivery Partner App. Testing ensure seamless order creation, acceptance, delivery workflows, tracking accuracy, and payment reliability.
+
+Entry Criteria
+These are conditions that must be met before testing can begin, such as a stable build, working APIs, and available test data.
+- Test build deployed successfully.
+- Test data prepared (users, restaurants, menu items).
+- Test environment stable.
+- Required dependencies (API servers, maps, payment gateway) are active.
+- Test cases reviewed and approved.
+
+Test Items
+These are the parts of the application that will be tested, including the User App, Restaurant Panel, Delivery Partner App, backend services, and integrations.
+Software Risk Issues
+This identifies possible risks such as server errors, payment failures, or tracking issues that may affect the testing process or app performance.
+- Payment gateway downtime may affect order placement.
+- Incorrect location tracking can cause delivery delays.
+- API failure may disrupt order flow.
+- Server performance issues during peak hours.
+- Data sync issues between modules (User, Restaurant, Delivery).
+- Duplicate order charges or refunds.
+
+Features to be Tested
+The following features are within testing scope:
+1. User App: Signup/Login, restaurant search, menu browsing, cart, checkout, payments, live tracking, order history, refund flow.
+2. Restaurant Module: Order receive, Accept/Reject, food preparation, ready-for-pickup notifications.
+3. Delivery Partner Module: Order notifications, accept/reject, navigation, pickup, delivery, final confirmation.
+
+
+
+
+
+Features Not to be Tested
+This section lists functions that are not included in the current testing scope, such as admin tools or unrelated internal dashboards.
+- Admin dashboard features unrelated to order flow.
+- Marketing banner management.
+- Internal analytics dashboards not linked to order processing.
+- Third-party internal systems beyond app communication boundaries.
+
+Approach or Strategy
+Test Approach – 
+
+Test each feature one by one to make sure it works correctly.
+Test how all modules work together in the complete order flow.
+Check if the app design is easy to use and looks correct.
+Test APIs to confirm data is sent and received properly.
+After fixing bugs, test again to ensure nothing else broke (regression).
+
+Test Strategy – 
+
+Focus on testing all main functions of User, Restaurant, and Delivery modules.
+Ensure the complete order flow works smoothly end‑to‑end.
+Test usability so users can operate the app easily.
+Check app performance during heavy usage or peak time.
+Do UAT to confirm the app works correctly for real‑life scenarios.
+
+Item Pass or Fail Criteria
+This explains how a test case is marked as passed or failed depending on whether the expected result matches the actual result.
+Suspension Criteria and Resumption Requirements
+This defines when testing should be paused, such as during a server crash, and what must be fixed before resuming.
+Testing will be suspended if:
+- Critical API services are down.
+- Application fails to launch.
+- Login functionality stops working.
+- Payment gateway becomes unavailable.
+Testing will resume once blockers are fixed and verified by smoke testing.
+
+Exit Criteria
+These are the conditions required to conclude testing, such as fixing all major defects and achieving a high pass percentage.
+- All planned test cases executed.
+- No open Critical or High defects.
+- 95%+ test cases passed successfully.
+- Test summary report prepared.
+- Product Owner approval for release.
+
